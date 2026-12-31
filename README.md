@@ -1,6 +1,4 @@
-## Hi there 👋
-
-Hi, I'm Gilliane 👋
+## Hi, I'm Gilliane 👋
 🎓 MSc Student in Econometrics and Statistics
 
 📊 Interested in Data Science, Statistical Modelling and Machine Learning.
