@@ -19,10 +19,12 @@ With a background in mathematics, statistics and economics, I'm particularly int
 
 | Project | Description | Status |
 |---------|-------------|--------|
-| [📈 Climate Tail Dependence](https://github.com/gillianedji/Climate-Tail-Dependence-and-Sector-Returns) | Copula models, harmonic regression & CVaR | ✅ Available |
+| [🔬 Sandpile Model (BTW)](https://github.com/gillianedji/Sandpile_Model.git) | Simulation of self-organised criticality) | ✅ Available |
+| [📈 Climate Tail Dependence](https://github.com/gillianedji/Climate-Tail-Dependence-and-Sector-Returns) | Copula models, harmonic regression & CVaR | 📁 Coming Soon |
 | 🏥 Patient Outcome Prediction | Multiclass classification & predictive modelling | 📁 Coming Soon |
 | 🤖 Patient Trust & AI in Healthcare | Statistical analysis of patient trust in AI | 📁 Coming Soon |
 | 💰 Wage Determinants | Econometric analysis using INSEE data | 📁 Coming Soon |
+| 💻 Typed Virtual Machine | Implementation of a typed stack-based virtual machine | 📁 Coming Soon |
 
 ---
 
